@@ -22,6 +22,12 @@ Este proyecto consiste en el desarrollo y estilado de un panel de usuario utiliz
 
 ---
 
+## Prototipo de Figma
+Puedes ver el diseño y prototipo de la aplicación en el siguiente enlace:
+[Ver Prototipo en Figma](https://www.figma.com/proto/YVAAg9nXePP0AEITzGbvm2/Sin-t%C3%ADtulo?node-id=0-1&t=HcMZHIzwBryPntke-1)
+
+---
+
 ## Cómo ejecutar el proyecto
 1. Instala las dependencias: `npm install`
 2. Ejecuta en modo desarrollo: `npm run dev`
